@@ -1,15 +1,13 @@
-# Configuration Netlify pour Wiki PowerPoint
-
 [build]
-  command = "mkdocs build"
+  command = "pip install mkdocs mkdocs-material pymdown-extensions && mkdocs build"
   publish = "site"
 
 [context.production]
-  command = "mkdocs build"
+  command = "pip install mkdocs mkdocs-material pymdown-extensions && mkdocs build"
   publish = "site"
 
 [context.deploy-preview]
-  command = "mkdocs build"
+  command = "pip install mkdocs mkdocs-material pymdown-extensions && mkdocs build"
   publish = "site"
 
 [[redirects]]
