@@ -1,0 +1,29 @@
+# MkDocs build directory
+site/
+
+# Python virtual environments
+mkdocs-env/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+.cache/
+
+# Environment files
+.env
+.env.local
+.env.*.local

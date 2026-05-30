@@ -1,0 +1,59 @@
+site_name: Wiki PowerPoint - Formation
+site_description: Guide complet et professionnel pour maîtriser Microsoft PowerPoint
+site_author: DB Formation
+
+docs_dir: src/
+site_dir: site/
+
+theme:
+  name: material
+  language: fr
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Mode clair
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Mode sombre
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.expand
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search:
+      lang: fr
+
+markdown_extensions:
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight
+  - toc:
+      toc_depth: 3
+  - tables
+  - attr_list
+
+nav:
+  - Accueil: index.md
+  - "Démarrer Rapidement": getting-started.md
+  - "Architecture": architecture.md
+  - "Diagrammes": diagrams.md
+  - "Modules":
+    - "Création & Structure": modules/creation.md
+    - "Design & Mise en page": modules/design.md
+    - "Objets & Contenu": modules/objets.md
+    - "Animations & Transitions": modules/animations.md
+    - "Collaboration & Partage": modules/collaboration.md
+
+copyright: "© 2026 DB Formation - Tous droits réservés"
